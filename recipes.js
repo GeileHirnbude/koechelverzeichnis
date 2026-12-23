@@ -7,8 +7,8 @@ const RECIPES = [
     image: "images/cinnamon-maple-almonds.jpg",
     instagram: "https://www.instagram.com/reels/DCXQEIiSu1x/",
     categories: {
-      de: ["Snack", "Nüsse", "Proteinreich", "Vegetarisch"],
-      en: ["Snack", "Nuts", "High-Protein", "Vegetarian"],
+      de: ["Snack", "Nüsse", "Proteinreich", "Ballaststoffreich", "Ungesättigte Fette", "Vegetarisch"],
+      en: ["Snack", "Nuts", "High-Protein", "High-Fibre", "Unsaturated Fats", "Vegetarian"],
     },
     description: {
       de: "Die einfachsten, leckersten gerösteten Mandeln mit nur vier Zutaten und ohne raffinierten Zucker. Ofen auf 175 °C vorheizen, Mandeln 5 Minuten backen, mit den restlichen Zutaten vermischen und weitere 12–15 Minuten backen, bis sie goldbraun und duftend sind. Rezept von @perchancetocook.",
@@ -34,8 +34,8 @@ const RECIPES = [
     image: "images/persimmon-pudding.jpg",
     instagram: "https://www.instagram.com/reel/DhSLjt6Iry5/",
     categories: {
-      de: ["Dessert", "No-Bake", "Vegetarisch"],
-      en: ["Dessert", "No-Bake", "Vegetarian"],
+      de: ["Dessert", "No-Bake", "Ballaststoffreich", "Vegetarisch"],
+      en: ["Dessert", "No-Bake", "High-Fibre", "Vegetarian"],
     },
     description: {
       de: "Seidiger No-Bake-Schokoladenpudding aus nur vier Zutaten. Sharon-Frucht (reife Kaki) schälen und klein schneiden, zusammen mit Kakaopulver und Wasser im Mixer glatt pürieren. In ein kleines Glas, eine Schüssel oder Förmchen füllen und idealerweise über Nacht kühlen, bis der Pudding gestockt ist. Mit einem Messer den Rand lösen, auf einen Teller stürzen und genießen.",
