@@ -1,13 +1,13 @@
 const TRANSLATIONS = {
   de: {
-    subtitle: "Unsere Rezepte, an einem Ort.",
+    subtitle: "Gesund und lecker",
     searchPlaceholder: "Rezepte durchsuchen…",
     allTag: "Alle",
     ingredients: "Zutaten",
     instagramCta: "Beitrag ansehen",
   },
   en: {
-    subtitle: "Our recipes, all in one place.",
+    subtitle: "Healthy and delicious",
     searchPlaceholder: "Search recipes…",
     allTag: "All",
     ingredients: "Ingredients",
