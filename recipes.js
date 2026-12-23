@@ -3,6 +3,7 @@ const RECIPES = [
     title: "Dummy-Pasta mit Tomatensauce",
     image: "images/dummy-pasta.svg",
     instagram: "https://www.instagram.com/",
+    categories: ["Pasta", "Vegetarisch"],
     description:
       "Ein einfaches, schnelles Alltagsgericht: Pasta mit hausgemachter Tomatensauce, Knoblauch und frischem Basilikum.",
     ingredients: [

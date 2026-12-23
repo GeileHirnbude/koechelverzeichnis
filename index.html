@@ -12,6 +12,11 @@
     <p class="subtitle">Unsere Rezepte, an einem Ort.</p>
   </header>
 
+  <div class="controls" id="controls">
+    <input id="search" type="search" placeholder="Rezepte durchsuchen…">
+    <div id="category-filter" class="tags"></div>
+  </div>
+
   <main id="recipe-grid"></main>
 
   <template id="recipe-card">
@@ -19,6 +24,7 @@
       <img class="recipe-img" alt="">
       <div class="recipe-body">
         <h2 class="recipe-title"></h2>
+        <div class="recipe-cats"></div>
         <p class="recipe-desc"></p>
         <h3>Zutaten</h3>
         <ul class="recipe-ingredients"></ul>
