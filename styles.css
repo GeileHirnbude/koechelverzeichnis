@@ -16,7 +16,7 @@
 
 body {
   font-family: Georgia, "Times New Roman", serif;
-  background-image: url("images/background.png");
+  background-image: url("images/background-pale.png");
   background-repeat: repeat;
   background-size: 512px auto;
   color: var(--text);
