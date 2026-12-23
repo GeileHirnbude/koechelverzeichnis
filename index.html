@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koechelverzeichnis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Koechelverzeichnis</h1>
+    <p class="subtitle">Unsere Rezepte, an einem Ort.</p>
+  </header>
+
+  <main id="recipe-grid"></main>
+
+  <template id="recipe-card">
+    <article class="recipe">
+      <img class="recipe-img" alt="">
+      <div class="recipe-body">
+        <h2 class="recipe-title"></h2>
+        <p class="recipe-desc"></p>
+        <h3>Zutaten</h3>
+        <ul class="recipe-ingredients"></ul>
+        <a class="recipe-instagram" target="_blank" rel="noopener">Beitrag ansehen</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="recipes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

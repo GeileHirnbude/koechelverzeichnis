@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0392b"/>
+      <stop offset="1" stop-color="#96281b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g transform="translate(400,300)">
+    <circle r="150" fill="#e67e22"/>
+    <circle r="135" fill="#f39c12"/>
+    <circle r="40" fill="#e67e22"/>
+    <rect x="-170" y="60" rx="8" width="340" height="22" fill="#fff"/>
+    <rect x="-150" y="50" rx="7" width="300" height="10" fill="#c0392b"/>
+    <rect x="-150" y="82" rx="7" width="300" height="10" fill="#c0392b"/>
+  </g>
+  <text x="400" y="540" font-family="Georgia, serif" font-size="34" fill="#fff" text-anchor="middle">Pasta-Sauce &middot; Dummy-Bild</text>
+</svg>
