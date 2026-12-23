@@ -5,7 +5,7 @@ const categoryFilter = document.getElementById("category-filter");
 const toggleButtons = document.querySelectorAll("#lang-toggle button");
 
 let lang = localStorage.getItem("lang") || "de";
-let activeCategory = null;
+let activeCategories = new Set();
 
 function t(key) {
   return TRANSLATIONS[lang][key];
@@ -37,14 +37,23 @@ function buildFilters(categories) {
     btn.className = "tag-btn";
     btn.textContent = cat === null ? t("allTag") : cat;
     btn.dataset.category = cat === null ? "" : cat;
-    if (activeCategory === cat) {
+    if (activeCategories.has(cat)) {
       btn.classList.add("active");
     }
     btn.addEventListener("click", () => {
-      activeCategory = cat;
+      if (cat === null) {
+        activeCategories = activeCategories.size ? new Set() : new Set(categories);
+      } else if (activeCategories.has(cat)) {
+        activeCategories.delete(cat);
+      } else {
+        activeCategories.add(cat);
+      }
       categoryFilter
         .querySelectorAll(".tag-btn")
-        .forEach((b) => b.classList.toggle("active", b === btn));
+        .forEach((b) => {
+          const key = b.dataset.category === "" ? null : b.dataset.category;
+          b.classList.toggle("active", activeCategories.has(key));
+        });
       render();
     });
     categoryFilter.appendChild(btn);
@@ -61,8 +70,11 @@ function matchesFilters(recipe) {
   if (query && !haystack.includes(query)) {
     return false;
   }
-  if (activeCategory && !(recipe.categories[lang] || []).includes(activeCategory)) {
-    return false;
+  const cats = recipe.categories[lang] || [];
+  for (const cat of activeCategories) {
+    if (!cats.includes(cat)) {
+      return false;
+    }
   }
   return true;
 }
@@ -119,7 +131,7 @@ function setLang(next) {
   lang = next;
   localStorage.setItem("lang", lang);
   applyI18n();
-  activeCategory = null;
+  activeCategories = new Set();
   buildFilters(uniqueCategories(RECIPES));
   render();
 }
