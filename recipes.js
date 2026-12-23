@@ -7,11 +7,11 @@ const RECIPES = [
     image: "images/edamame.jpg",
     instagram: "https://www.instagram.com/reel/De6LZPBpMdL/",
     categories: {
-      de: ["Herzhaft", "Pflanzliches Protein", "Ballaststoffe", "Vegetarisch"],
-      en: ["Savory", "Plant Protein", "Fibre", "Vegetarian"],
+      de: ["Herzhaft", "Pflanzliches Protein", "Ballaststoffe", "Vegetarisch", "Vegan"],
+      en: ["Savory", "Plant Protein", "Fibre", "Vegetarian", "Vegan"],
     },
     description: {
-      de: "Konnte: Knusprige asiatische Edamame in einer süß-scharfen Sauce, gewendet in Maisstärke und Sesam, anschließend im Heißluftgarer knusprig gebacken. Perfekt als proteinreicher Snack für Partys oder zwischendurch.",
+      de: "Knusprige asiatische Edamame in einer süß-scharfen Sauce, gewendet in Maisstärke und Sesam, anschließend im Heißluftgarer knusprig gebacken. Perfekt als proteinreicher Snack für Partys oder zwischendurch.",
       en: "Crispy Asian-style edamame tossed in a spicy-sweet sauce, coated with cornflour and sesame seeds, then air-fried to a crunchy snack. Perfect as a protein-rich appetizer for parties or a quick bite.",
     },
     ingredients: {
@@ -47,8 +47,8 @@ const RECIPES = [
     image: "images/cheddar-biscuits.jpg",
     instagram: "https://www.instagram.com/reel/DewpNNZt27D/",
     categories: {
-      de: ["Herzhaft", "Proteinreich", "Kalzium"],
-      en: ["Savory", "Protein", "Calcium"],
+      de: ["Herzhaft", "Proteinreich", "Kalzium", "Vegetarisch"],
+      en: ["Savory", "Protein", "Calcium", "Vegetarian"],
     },
     description: {
       de: "Fluffige, käsige Cheddar-Biscuits aus Hüttenkäse und scharfem Cheddar – reichhaltig und herzhaft im Geschmack. Schnell zubereitet und perfekt zum Frühstück oder als Snack.",
@@ -67,8 +67,8 @@ const RECIPES = [
     image: "images/oat-crackers.jpg",
     instagram: "https://www.instagram.com/reel/DgPQ-oJSSru/",
     categories: {
-      de: ["Herzhaft", "Ballaststoffe", "Pflanzliches Protein"],
-      en: ["Savory", "Fibre", "Plant Protein"],
+      de: ["Herzhaft", "Ballaststoffe", "Pflanzliches Protein", "Vegetarisch", "Vegan"],
+      en: ["Savory", "Fibre", "Plant Protein", "Vegetarian", "Vegan"],
     },
     description: {
       de: "Herzhafte Protein-Cracker mit Tomaten, italienischen Kräutern und Sesam. Im Heißluftgarer knusprig gebacken, ein süßungsfreier Snack mit niedrigem glykämischem Index.",
@@ -87,8 +87,8 @@ const RECIPES = [
     image: "images/seed-bread.jpg",
     instagram: "https://www.instagram.com/reel/DffUhOZsRQr/",
     categories: {
-      de: ["Herzhaft", "Ballaststoffe", "Omega-3 ALA", "Magnesium"],
-      en: ["Savory", "Fibre", "Omega-3 ALA", "Magnesium"],
+      de: ["Herzhaft", "Ballaststoffe", "Omega-3", "Magnesium", "Vegetarisch", "Vegan"],
+      en: ["Savory", "Fibre", "Omega-3", "Magnesium", "Vegetarian", "Vegan"],
     },
     description: {
       de: "Herzhaftes, nussfreies Samenbrot aus Hafer, Buchweizen und einer Vielfalt an Samen. Chia und Flohsamenschalen sorgen ohne Mehl und Kneten für eine feuchte, kernige Krume. Perfekt getoastet mit Butter oder Hüttenkäse.",
@@ -127,8 +127,8 @@ const RECIPES = [
     image: "images/salmon-bites.jpg",
     instagram: "https://www.instagram.com/reel/DgSzLCjpub5/",
     categories: {
-      de: ["Herzhaft", "Proteinreich", "Omega-3 ALA"],
-      en: ["Savory", "Protein", "Omega-3 ALA"],
+      de: ["Herzhaft", "Proteinreich", "Omega-3"],
+      en: ["Savory", "Protein", "Omega-3"],
     },
     description: {
       de: "Süß-säuerliche, herzhafte Lachs-Bites für gemütliche Abende. Lachs in der Pfanne goldbraun gegart und in einer glänzenden Ahorn-Apfel-Glasur umhüllt – ein schnelles, beeindruckendes Gericht voller Omega-3-Fettsäuren.",
@@ -167,8 +167,8 @@ const RECIPES = [
     image: "images/banana-brownies.jpg",
     instagram: "https://www.instagram.com/reel/DeXUt0Hxq6d/",
     categories: {
-      de: ["Süß", "Proteinreich", "Ballaststoffe"],
-      en: ["Sweet", "Protein", "Fibre"],
+      de: ["Süß", "Proteinreich", "Ballaststoffe", "Vegetarisch"],
+      en: ["Sweet", "Protein", "Fibre", "Vegetarian"],
     },
     description: {
       de: "Proteinreiche Banana-Bread-Brownies aus reifen Bananen, Datteln und Molkenprotein – saftig, schokoladig und mit einer leichten Blaubeersüße. Sättigendes Frühstück oder Snack, das Energie liefert.",
@@ -187,8 +187,8 @@ const RECIPES = [
     image: "images/baby-muffins.jpg",
     instagram: "https://www.instagram.com/reel/DOMQU3aD-n4/",
     categories: {
-      de: ["Süß", "Proteinreich", "Kalzium", "Gefriergeeignet"],
-      en: ["Sweet", "Protein", "Calcium", "Freezer-Friendly"],
+      de: ["Süß", "Proteinreich", "Kalzium", "Gefriergeeignet", "Vegetarisch"],
+      en: ["Sweet", "Protein", "Calcium", "Freezer-Friendly", "Vegetarian"],
     },
     description: {
       de: "Fluffige Baby-Frucht-Muffins mit Protein aus Hafer und griechischem Joghurt, natürlich gesüßt mit Bananen. Beeren oder Schokodrops geben den Geschmack – ein perfekter Snack für Kinder.",
@@ -207,8 +207,8 @@ const RECIPES = [
     image: "images/energy-balls.jpg",
     instagram: "https://www.instagram.com/reel/De15Z3aMoO2/",
     categories: {
-      de: ["Süß", "Magnesium", "Vegan", "Ohne Backen"],
-      en: ["Sweet", "Magnesium", "Vegan", "No Baking"],
+      de: ["Süß", "Magnesium", "Ballaststoffe", "Vegan", "Ohne Backen"],
+      en: ["Sweet", "Magnesium", "Fibre", "Vegan", "No Baking"],
     },
     description: {
       de: "Pflanzliche Energiebällchen aus knackigen Mandeln, süßen Medjool-Datteln und reichhaltigem Kakao. Etwas Mandelmus und entkoffeinierter Kaffee geben Tiefe, eine Prise Salz balanciert die Aromen.",
@@ -227,8 +227,8 @@ const RECIPES = [
     image: "images/apple-protein-cookies.jpg",
     instagram: "https://www.instagram.com/reel/DKR1PmdxRmH/",
     categories: {
-      de: ["Süß", "Proteinreich", "Ballaststoffe"],
-      en: ["Sweet", "Protein", "Fibre"],
+      de: ["Süß", "Proteinreich", "Ballaststoffe", "Vegetarisch"],
+      en: ["Sweet", "Protein", "Fibre", "Vegetarian"],
     },
     description: {
       de: "Proteinreiche Cookies, die süße, zimtige Äpfel mit einem feuchten Haferteig vereinen. Griechischer Joghurt hält sie zart – perfekt als Snack nach dem Training.",
@@ -247,8 +247,8 @@ const RECIPES = [
     image: "images/mochis.jpg",
     instagram: "https://www.instagram.com/reel/DePtMrTh3lv/",
     categories: {
-      de: ["Süß", "Kalzium", "Ohne Backen"],
-      en: ["Sweet", "Calcium", "No Baking"],
+      de: ["Süß", "Kalzium", "Ohne Backen", "Vegetarisch"],
+      en: ["Sweet", "Calcium", "No Baking", "Vegetarian"],
     },
     description: {
       de: "Gesunde Mochi-Bites aus kauigem Reispapier mit cremiger griechischer-Joghurt-Füllung, frischer Kiwi, Erdbeere und Banane. Natürlich süß, erfrischend und perfekt als schneller, ge­wissensfreier Snack.",
@@ -267,8 +267,8 @@ const RECIPES = [
     image: "images/chia-pudding.jpg",
     instagram: "https://www.instagram.com/reel/DZ5I_MLIHy2/",
     categories: {
-      de: ["Süß", "Omega-3 ALA", "Ballaststoffe", "Pflanzliches Protein", "Vegan", "Ohne Backen"],
-      en: ["Sweet", "Omega-3 ALA", "Fibre", "Plant Protein", "Vegan", "No Baking"],
+      de: ["Süß", "Omega-3", "Ballaststoffe", "Pflanzliches Protein", "Vegan", "Ohne Backen"],
+      en: ["Sweet", "Omega-3", "Fibre", "Plant Protein", "Vegan", "No Baking"],
     },
     description: {
       de: "Cremiger Himbeer-Chia-Pudding für den Meal-Prep: gefrorene Himbeeren mit Sojamilch pürieren, Chiasamen einrühren, in Gläser füllen und über Nacht kühlen.",
@@ -287,8 +287,8 @@ const RECIPES = [
     image: "images/cinnamon-maple-almonds.jpg",
     instagram: "https://www.instagram.com/reels/DCXQEIiSu1x/",
     categories: {
-      de: ["Herzhaft", "Proteinreich", "Ballaststoffe", "Vegetarisch"],
-      en: ["Savory", "Protein", "Fibre", "Vegetarian"],
+      de: ["Süß", "Proteinreich", "Ballaststoffe", "Vegetarisch", "Vegan"],
+      en: ["Sweet", "Protein", "Fibre", "Vegetarian", "Vegan"],
     },
     description: {
       de: "Die einfachsten, leckersten gerösteten Mandeln mit nur vier Zutaten und ohne raffinierten Zucker. Ofen auf 175 °C vorheizen, Mandeln 5 Minuten backen, mit den restlichen Zutaten vermischen und weitere 12–15 Minuten backen, bis sie goldbraun und duftend sind. Rezept von @perchancetocook.",
@@ -314,8 +314,8 @@ const RECIPES = [
     image: "images/persimmon-pudding.jpg",
     instagram: "https://www.instagram.com/reel/DhSLjt6Iry5/",
     categories: {
-      de: ["Süß", "Ballaststoffe", "Vegetarisch"],
-      en: ["Sweet", "Fibre", "Vegetarian"],
+      de: ["Süß", "Ballaststoffe", "Vegetarisch", "Ohne Backen"],
+      en: ["Sweet", "Fibre", "Vegetarian", "No Baking"],
     },
     description: {
       de: "Seidiger No-Bake-Schokoladenpudding aus nur vier Zutaten. Sharon-Frucht (reife Kaki) schälen und klein schneiden, zusammen mit Kakaopulver und Wasser im Mixer glatt pürieren. In ein kleines Glas, eine Schüssel oder Förmchen füllen und idealerweise über Nacht kühlen, bis der Pudding gestockt ist. Mit einem Messer den Rand lösen, auf einen Teller stürzen und genießen.",
