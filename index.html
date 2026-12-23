@@ -9,11 +9,15 @@
 <body>
   <header>
     <h1>Koechelverzeichnis</h1>
-    <p class="subtitle">Unsere Rezepte, an einem Ort.</p>
+    <p class="subtitle" data-i18n="subtitle">Unsere Rezepte, an einem Ort.</p>
+    <div class="lang-toggle" id="lang-toggle">
+      <button data-lang="de" class="active">DE</button>
+      <button data-lang="en">EN</button>
+    </div>
   </header>
 
   <div class="controls" id="controls">
-    <input id="search" type="search" placeholder="Rezepte durchsuchen…">
+    <input id="search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Rezepte durchsuchen…">
     <div id="category-filter" class="tags"></div>
   </div>
 
@@ -26,13 +30,14 @@
         <h2 class="recipe-title"></h2>
         <div class="recipe-cats"></div>
         <p class="recipe-desc"></p>
-        <h3>Zutaten</h3>
+        <h3 class="ingredients-heading" data-i18n="ingredients">Zutaten</h3>
         <ul class="recipe-ingredients"></ul>
-        <a class="recipe-instagram" target="_blank" rel="noopener">Beitrag ansehen</a>
+        <a class="recipe-instagram" data-i18n="instagramCta" target="_blank" rel="noopener">Beitrag ansehen</a>
       </div>
     </article>
   </template>
 
+  <script src="translations.js"></script>
   <script src="recipes.js"></script>
   <script src="script.js"></script>
 </body>

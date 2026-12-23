@@ -2,12 +2,31 @@ const grid = document.getElementById("recipe-grid");
 const template = document.getElementById("recipe-card");
 const searchInput = document.getElementById("search");
 const categoryFilter = document.getElementById("category-filter");
+const toggleButtons = document.querySelectorAll("#lang-toggle button");
 
+let lang = localStorage.getItem("lang") || "de";
 let activeCategory = null;
+
+function t(key) {
+  return TRANSLATIONS[lang][key];
+}
+
+function applyI18n() {
+  document.documentElement.lang = lang;
+  document
+    .querySelectorAll("[data-i18n]")
+    .forEach((el) => (el.textContent = t(el.dataset.i18n)));
+  document
+    .querySelectorAll("[data-i18n-placeholder]")
+    .forEach((el) => (el.placeholder = t(el.dataset.i18nPlaceholder)));
+  toggleButtons.forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+}
 
 function uniqueCategories(recipes) {
   const set = new Set();
-  recipes.forEach((r) => (r.categories || []).forEach((c) => set.add(c)));
+  recipes.forEach((r) => (r.categories[lang] || []).forEach((c) => set.add(c)));
   return Array.from(set).sort();
 }
 
@@ -16,7 +35,7 @@ function buildFilters(categories) {
   [null, ...categories].forEach((cat) => {
     const btn = document.createElement("button");
     btn.className = "tag-btn";
-    btn.textContent = cat === null ? "Alle" : cat;
+    btn.textContent = cat === null ? t("allTag") : cat;
     btn.dataset.category = cat === null ? "" : cat;
     if (activeCategory === cat) {
       btn.classList.add("active");
@@ -34,18 +53,15 @@ function buildFilters(categories) {
 
 function matchesFilters(recipe) {
   const query = searchInput.value.trim().toLowerCase();
-  const haystack = [
-    recipe.title,
-    recipe.description,
-    ...(recipe.ingredients || []),
-    ...(recipe.categories || []),
-  ]
+  const haystack = [recipe.title[lang], recipe.description[lang]]
+    .concat(recipe.ingredients[lang] || [])
+    .concat(recipe.categories[lang] || [])
     .join(" ")
     .toLowerCase();
   if (query && !haystack.includes(query)) {
     return false;
   }
-  if (activeCategory && !(recipe.categories || []).includes(activeCategory)) {
+  if (activeCategory && !(recipe.categories[lang] || []).includes(activeCategory)) {
     return false;
   }
   return true;
@@ -53,30 +69,27 @@ function matchesFilters(recipe) {
 
 function recipeCard(recipe) {
   const node = template.content.cloneNode(true);
-
-  const title = node.querySelector(".recipe-title");
-  title.textContent = recipe.title;
-
-  const img = node.querySelector(".recipe-img");
-  img.src = recipe.image;
-  img.alt = recipe.title;
+  node.querySelector(".recipe-img").src = recipe.image;
+  node.querySelector(".recipe-img").alt = recipe.title[lang];
+  node.querySelector(".recipe-title").textContent = recipe.title[lang];
+  node.querySelector(".ingredients-heading").textContent = t("ingredients");
 
   const cats = node.querySelector(".recipe-cats");
-  (recipe.categories || []).forEach((cat) => {
+  (recipe.categories[lang] || []).forEach((cat) => {
     const span = document.createElement("span");
     span.className = "cat-tag";
     span.textContent = cat;
     cats.appendChild(span);
   });
 
-  if (recipe.description) {
-    node.querySelector(".recipe-desc").textContent = recipe.description;
+  if (recipe.description && recipe.description[lang]) {
+    node.querySelector(".recipe-desc").textContent = recipe.description[lang];
   } else {
     node.querySelector(".recipe-desc").remove();
   }
 
   const list = node.querySelector(".recipe-ingredients");
-  recipe.ingredients.forEach((ingredient) => {
+  (recipe.ingredients?.[lang] || []).forEach((ingredient) => {
     const li = document.createElement("li");
     li.textContent = ingredient;
     list.appendChild(li);
@@ -85,6 +98,7 @@ function recipeCard(recipe) {
   const instagram = node.querySelector(".recipe-instagram");
   if (recipe.instagram) {
     instagram.href = recipe.instagram;
+    instagram.textContent = t("instagramCta");
   } else {
     instagram.remove();
   }
@@ -101,7 +115,20 @@ function render() {
   grid.appendChild(fragment);
 }
 
+function setLang(next) {
+  lang = next;
+  localStorage.setItem("lang", lang);
+  applyI18n();
+  activeCategory = null;
+  buildFilters(uniqueCategories(RECIPES));
+  render();
+}
+
+toggleButtons.forEach((btn) => {
+  btn.addEventListener("click", () => setLang(btn.dataset.lang));
+});
 searchInput.addEventListener("input", render);
 
+applyI18n();
 buildFilters(uniqueCategories(RECIPES));
 render();

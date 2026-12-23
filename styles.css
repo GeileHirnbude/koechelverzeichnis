@@ -37,6 +37,38 @@ header h1 {
   margin-top: 0.25rem;
 }
 
+.lang-toggle {
+  display: inline-flex;
+  margin-top: 1rem;
+  border: 1px solid #e0d5c4;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lang-toggle button {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 1rem;
+  border: none;
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.lang-toggle button + button {
+  border-left: 1px solid #e0d5c4;
+}
+
+.lang-toggle button:hover {
+  color: var(--accent);
+}
+
+.lang-toggle button.active {
+  background: var(--accent);
+  color: #fff;
+}
+
 .controls {
   max-width: 1200px;
   margin: 0 auto;
