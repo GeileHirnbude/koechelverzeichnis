@@ -7,8 +7,8 @@ const RECIPES = [
     image: "images/cinnamon-maple-almonds.jpg",
     instagram: "https://www.instagram.com/reels/DCXQEIiSu1x/",
     categories: {
-      de: ["Snack", "No-Bake", "Vegetarisch"],
-      en: ["Snack", "No-Bake", "Vegetarian"],
+      de: ["Snack", "Nüsse", "Proteinreich", "Vegetarisch"],
+      en: ["Snack", "Nuts", "High-Protein", "Vegetarian"],
     },
     description: {
       de: "Die einfachsten, leckersten gerösteten Mandeln mit nur vier Zutaten und ohne raffinierten Zucker. Ofen auf 175 °C vorheizen, Mandeln 5 Minuten backen, mit den restlichen Zutaten vermischen und weitere 12–15 Minuten backen, bis sie goldbraun und duftend sind. Rezept von @perchancetocook.",
