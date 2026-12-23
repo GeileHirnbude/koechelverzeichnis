@@ -82,8 +82,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Snack", "Omega-3 ALA", "Magnesium", "Ballaststoffe", "Batch-Prep"],
-      en: ["Snack", "Omega-3 ALA", "Magnesium", "Fibre", "Batch-Prep"],
+      de: ["Snack", "Omega-3 ALA", "Magnesium", "Ballaststoffe"],
+      en: ["Snack", "Omega-3 ALA", "Magnesium", "Fibre"],
     },
     description: {
       de: "Ein Brot aus Hafer, Buchweizen, Leinsamen, Kürbiskernen, Chia und Sonnenblumenkernen backen. In portable snack-Scheiben schneiden.",
@@ -101,8 +101,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Snack", "Pflanzliches Protein", "Eisen", "Ballaststoffe", "Vegan"],
-      en: ["Snack", "Plant Protein", "Iron", "Fibre", "Vegan"],
+      de: ["Snack", "Pflanzliches Protein", "Ballaststoffe", "Vegan"],
+      en: ["Snack", "Plant Protein", "Fibre", "Vegan"],
     },
     description: {
       de: "Gekochte Kichererbsen, Zwiebel, Kräuter, Kreuzkümmel und Kichererbsenmehl pürieren. Kleine Patties formen und im Heißluftgerät frittieren. Allein oder im Mini-Hummus-Wrap genießen.",
@@ -120,8 +120,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Snack", "Omega-3 EPA/DHA", "Vitamin D", "Proteinreich"],
-      en: ["Snack", "Omega-3 EPA/DHA", "Vitamin D", "Protein"],
+      de: ["Snack", "Proteinreich"],
+      en: ["Snack", "Protein"],
     },
     description: {
       de: "Lachs würfeln und in der Pfanne braten, bis er durchgegart ist. Mit einer Glasur aus Apfel, Ahornsirup, Senf und Sojasauce überziehen. In einer Snackbox gekühlt servieren.",
@@ -158,8 +158,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Süßigkeit", "Proteinreich", "Vollkorn"],
-      en: ["Sweet Snack", "Protein", "Whole Grains"],
+      de: ["Süßigkeit", "Proteinreich"],
+      en: ["Sweet Snack", "Protein"],
     },
     description: {
       de: "Bananen, Datteln, Eier, Milch, Kakao, Hafer, Molkenprotein und Blaubeeren zu einem Teig mixen. Backen und in Stücke schneiden.",
@@ -234,8 +234,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Süßigkeit", "Vitamin C", "Kalzium", "Ohne Backen"],
-      en: ["Sweet Snack", "Vitamin C", "Calcium", "No Baking"],
+      de: ["Süßigkeit", "Kalzium", "Ohne Backen"],
+      en: ["Sweet Snack", "Calcium", "No Baking"],
     },
     description: {
       de: "Reispapier weich machen und kleine Portionen griechischen Joghurt, gemischt mit Erdbeeren, Kiwi und Banane, einwickeln. Gekühlt aufbewahren.",
@@ -253,8 +253,8 @@ const RECIPES = [
     },
     image: "images/placeholder.svg",
     categories: {
-      de: ["Süßigkeit", "Omega-3 ALA", "Ballaststoffe", "Pflanzliches Protein", "Vegan", "Ohne Kochen"],
-      en: ["Sweet Snack", "Omega-3 ALA", "Fibre", "Plant Protein", "Vegan", "No Cooking"],
+      de: ["Süßigkeit", "Omega-3 ALA", "Ballaststoffe", "Pflanzliches Protein", "Vegan", "Ohne Backen"],
+      en: ["Sweet Snack", "Omega-3 ALA", "Fibre", "Plant Protein", "Vegan", "No Baking"],
     },
     description: {
       de: "Himbeeren mit Sojamilch pürieren, Chiasamen einrühren, in vier Gläser füllen und über Nacht kühlen. Kalziumangereicherte Sojamilch wählen für einen zusätzlichen gesundheitlichen Nutzen.",
@@ -273,8 +273,8 @@ const RECIPES = [
     image: "images/cinnamon-maple-almonds.jpg",
     instagram: "https://www.instagram.com/reels/DCXQEIiSu1x/",
     categories: {
-      de: ["Snack", "Nüsse", "Proteinreich", "Ballaststoffe", "Ungesättigte Fette", "Vegetarisch"],
-      en: ["Snack", "Nuts", "High-Protein", "High-Fibre", "Unsaturated Fats", "Vegetarian"],
+      de: ["Snack", "Proteinreich", "Ballaststoffe", "Vegetarisch"],
+      en: ["Snack", "Protein", "Fibre", "Vegetarian"],
     },
     description: {
       de: "Die einfachsten, leckersten gerösteten Mandeln mit nur vier Zutaten und ohne raffinierten Zucker. Ofen auf 175 °C vorheizen, Mandeln 5 Minuten backen, mit den restlichen Zutaten vermischen und weitere 12–15 Minuten backen, bis sie goldbraun und duftend sind. Rezept von @perchancetocook.",
@@ -300,8 +300,8 @@ const RECIPES = [
     image: "images/persimmon-pudding.jpg",
     instagram: "https://www.instagram.com/reel/DhSLjt6Iry5/",
     categories: {
-      de: ["Dessert", "No-Bake", "Ballaststoffreich", "Vegetarisch"],
-      en: ["Dessert", "No-Bake", "High-Fibre", "Vegetarian"],
+      de: ["Ohne Backen", "Ballaststoffe", "Vegetarisch"],
+      en: ["No Baking", "Fibre", "Vegetarian"],
     },
     description: {
       de: "Seidiger No-Bake-Schokoladenpudding aus nur vier Zutaten. Sharon-Frucht (reife Kaki) schälen und klein schneiden, zusammen mit Kakaopulver und Wasser im Mixer glatt pürieren. In ein kleines Glas, eine Schüssel oder Förmchen füllen und idealerweise über Nacht kühlen, bis der Pudding gestockt ist. Mit einem Messer den Rand lösen, auf einen Teller stürzen und genießen.",
