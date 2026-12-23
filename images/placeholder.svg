@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0392b"/>
+      <stop offset="1" stop-color="#96281b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g transform="translate(400,270)" fill="#f5e9d0">
+    <circle cx="-100" cy="30" r="42"/>
+    <circle cx="30" cy="-20" r="52"/>
+    <circle cx="110" cy="40" r="34"/>
+    <path d="M -140 40 q 20 -70 80 -60 q 60 10 90 -30 q 40 30 120 -10 q 30 60 -40 90 q -70 30 -130 -10 z" opacity="0.35"/>
+  </g>
+  <text x="400" y="470" font-family="Georgia, serif" font-size="34" fill="#fff" text-anchor="middle">Bild folgt &middot; Image coming soon</text>
+</svg>
