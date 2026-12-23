@@ -1,5 +1,35 @@
 const RECIPES = [
   {
+    title: {
+      de: "Zimt-Ahorn geröstete Mandeln",
+      en: "Cinnamon Maple Roasted Almonds",
+    },
+    image: "images/cinnamon-maple-almonds.jpg",
+    instagram: "https://www.instagram.com/reels/DCXQEIiSu1x/",
+    categories: {
+      de: ["Snack", "No-Bake", "Vegetarisch"],
+      en: ["Snack", "No-Bake", "Vegetarian"],
+    },
+    description: {
+      de: "Die einfachsten, leckersten gerösteten Mandeln mit nur vier Zutaten und ohne raffinierten Zucker. Ofen auf 175 °C vorheizen, Mandeln 5 Minuten backen, mit den restlichen Zutaten vermischen und weitere 12–15 Minuten backen, bis sie goldbraun und duftend sind. Rezept von @perchancetocook.",
+      en: "The easiest, most delicious roasted almonds with only four ingredients and no refined sugar. Set the oven to 350°F, bake the almonds for 5 minutes, mix with the remaining ingredients and bake for another 12–15 minutes until golden and fragrant. Recipe from @perchancetocook.",
+    },
+    ingredients: {
+      de: [
+        "1 Tasse Mandeln",
+        "1 EL Ahornsirup",
+        "1/2 TL Zimt",
+        "1 Prise Muskatnuss",
+      ],
+      en: [
+        "1 cup almonds",
+        "1 tbsp maple syrup",
+        "1/2 tsp cinnamon",
+        "pinch of nutmeg",
+      ],
+    },
+  },
+  {
     title: { de: "Schoko-Pudding aus Sharon-Frucht", en: "Chocolate Pudding from Sharon Fruit" },
     image: "images/persimmon-pudding.jpg",
     instagram: "https://www.instagram.com/reel/DhSLjt6Iry5/",
